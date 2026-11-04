@@ -1,0 +1,282 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "20ed223d29828daf9074",
+  "position": {
+    "x": 132.19070417580556,
+    "y": 339.71522480908476,
+    "z": 0,
+    "height": 709.3870925513811,
+    "width": 1773.4677313784528,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Doku"
+                    }
+                  },
+                  "Property": "Art"
+                }
+              },
+              "queryRef": "Union_Tabelle.Art",
+              "nativeQueryRef": "Art"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Doku"
+                    }
+                  },
+                  "Property": "Name"
+                }
+              },
+              "queryRef": "Union_Tabelle.Name",
+              "nativeQueryRef": "Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Doku"
+                    }
+                  },
+                  "Property": "Table"
+                }
+              },
+              "queryRef": "Union_Tabelle.Table",
+              "nativeQueryRef": "Table"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Doku"
+                    }
+                  },
+                  "Property": "Description"
+                }
+              },
+              "queryRef": "Union_Tabelle.Description",
+              "nativeQueryRef": "Description"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Doku"
+                    }
+                  },
+                  "Property": "Expression"
+                }
+              },
+              "queryRef": "Union_Tabelle.Expression",
+              "nativeQueryRef": "Expression"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Doku"
+                    }
+                  },
+                  "Property": "IsHidden"
+                }
+              },
+              "queryRef": "Union_Tabelle.IsHidden",
+              "nativeQueryRef": "IsHidden"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Doku"
+                  }
+                },
+                "Property": "Expression"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "90.25545425018288D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Union_Tabelle.Art"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "280.61994260800066D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Union_Tabelle.Name"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "175.9287299886735D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Union_Tabelle.Table"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "407.1399163492296D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Union_Tabelle.Description"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "687.9769617480133D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Union_Tabelle.Expression"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "101.66665776254534D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Union_Tabelle.IsHidden"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#01192c'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

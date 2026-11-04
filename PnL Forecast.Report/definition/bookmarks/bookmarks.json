@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "5737b9ba6d844526f9fa",
+      "displayName": "OV-Charts",
+      "children": [
+        "f88c11f91f361e355b19",
+        "f2329fe075e5e5061e26",
+        "ded957adfde2e2d441a4",
+        "dc0294b650d641fa7da1"
+      ]
+    },
+    {
+      "name": "a9a3ed60d6b685d9290e"
+    },
+    {
+      "name": "565c6e1cf1390e445afa"
+    },
+    {
+      "name": "0fe3b8496e2494908067"
+    },
+    {
+      "name": "8960b8d21a5bec26e908"
+    },
+    {
+      "name": "a792cf0e45820391d108"
+    },
+    {
+      "name": "858a3295dd5688009582"
+    },
+    {
+      "name": "c1c8c31d492947b0a707"
+    },
+    {
+      "name": "1f73023555752b707cce"
+    },
+    {
+      "name": "e5e7e87d9bdb4adb9328"
+    },
+    {
+      "name": "489fb903c44b6abec639"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 1275.199951171875,
+        "y": 187.19999694824219
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1022.6874544475003,
+            "y": 353.04802143246
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "43a37c36-3891-4f13-8cb3-62e1acd8fa6c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 220.48552926116446,
+            "y": 656.09604286492
+          },
+          "nodeIndex": "Dates",
+          "nodeLineageTag": "60649b20-b26d-4d8d-a077-43848e5c29cd",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 435.40562812779785,
+            "y": 302.38328911786107
+          },
+          "nodeIndex": "fact_pnl",
+          "nodeLineageTag": "f69b37a3-cb14-48e8-abf9-29280c65ceb7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 16
+        },
+        {
+          "location": {
+            "x": 1306.6874544475004,
+            "y": 439.04802143246
+          },
+          "nodeIndex": "Time/Version Intelligence",
+          "nodeLineageTag": "0db5070a-f249-4e89-a3f9-179635fc8a9a",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 19
+        },
+        {
+          "location": {
+            "x": 1590.6874544475004,
+            "y": 439.04802143246
+          },
+          "nodeIndex": "Z_lastRefresh",
+          "nodeLineageTag": "14245e81-24ed-479d-ba30-8754260a944c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 18
+        },
+        {
+          "location": {
+            "x": 1874.6874544475004,
+            "y": 427.04802143246
+          },
+          "nodeIndex": "Parameter Brand &. Subgroup",
+          "nodeLineageTag": "375a4ba4-4edd-477f-a501-ae9b14e3078c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 2158.6874544475004,
+            "y": 439.04802143246
+          },
+          "nodeIndex": "Scaling",
+          "nodeLineageTag": "ee59d74a-615b-4fab-8217-a1e58d0f3f00",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 2442.6874544475004,
+            "y": 415.04802143246
+          },
+          "nodeIndex": "KPI_Selection",
+          "nodeLineageTag": "278c993f-e91d-4603-8552-049de614069a",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 2726.6874544475004,
+            "y": 451.04802143246
+          },
+          "nodeIndex": "dim_version_Comparison",
+          "nodeLineageTag": "735ccf76-1eae-4b7d-a059-68ee05654844",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3010.6874544475004,
+            "y": 427.04802143246
+          },
+          "nodeIndex": "Waterfall KPI",
+          "nodeLineageTag": "b2f957fd-832f-4939-8547-6395d3710b37",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 788.68745444750039,
+            "y": 589.50654212487279
+          },
+          "nodeIndex": "dim_account",
+          "nodeLineageTag": "223f5ae3-e72a-4af7-93f9-2b465747b345",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 190.64933611022809
+          },
+          "nodeIndex": "dim_customer",
+          "nodeLineageTag": "2011c1a6-cd76-40c0-887c-890721fe73d1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.05778576721076,
+            "y": -50
+          },
+          "nodeIndex": "dim_organisation",
+          "nodeLineageTag": "fa4e9ded-dcea-4525-ab18-9a30db283421",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 721.58276917179023,
+            "y": 267.13638966904762
+          },
+          "nodeIndex": "dim_version",
+          "nodeLineageTag": "0c221320-1165-417b-8047-0647f6652ebc",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "Parameter_KPIs",
+          "nodeLineageTag": "c3f0d13a-2785-4cb2-8680-4cb0de422d08",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "dim_new_business_ratio",
+          "nodeLineageTag": "6d49062d-ece8-4e5e-a945-942ea67fda57",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "dim_org_account_project_mapping",
+          "nodeLineageTag": "fb262548-be67-4504-9991-c6920789a9d2",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "dim_org_customer_project_mapping",
+          "nodeLineageTag": "6d85b9ba-8b8b-4a40-b2c3-47f24e2bd1c9",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "dim_project",
+          "nodeLineageTag": "adcd8d1a-ba36-4855-ba41-b7b0b9fd47cb",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Alle Tabellen",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Alle Tabellen",
+  "defaultDiagram": "Alle Tabellen"
+}

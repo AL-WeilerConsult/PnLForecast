@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "39890cc76c61ab0d5e5a",
+  "position": {
+    "x": 8,
+    "y": 211,
+    "z": 8000,
+    "height": 200,
+    "width": 1879
+  },
+  "visualGroup": {
+    "displayName": "Karten",
+    "groupMode": "ScaleMode"
+  }
+}

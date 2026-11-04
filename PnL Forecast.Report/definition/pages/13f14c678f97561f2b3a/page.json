@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "13f14c678f97561f2b3a",
+  "displayName": "Quickinfo Legende",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 600,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

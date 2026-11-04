@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "35978c77c1322ebea057",
+  "position": {
+    "x": 202.16748768472905,
+    "y": 379.06403940886696,
+    "z": 4000,
+    "height": 396.35467980295567,
+    "width": 790.04926108374377,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Workforce Report",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "36pt",
+                      "color": "#102e52"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Diese Dokumentation gibt dir einen Überblick über die verwendeten Measures, Tabellen und Spalten in diesem Power BI Bericht. ",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#102e52"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sie hilft dir, die Datenstruktur besser zu verstehen und Analysen effizient zu nutzen. Navigiere über einen der Button zur Detailtabelle.",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#102e52"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
