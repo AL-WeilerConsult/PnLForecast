@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "0899cfc3b066d2c0d007",
   "position": {
     "x": 218.51929912301071,
@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 44.089762703947542,
     "width": 1656.300951510023,
-    "tabOrder": 8000
+    "tabOrder": 9000
   },
   "visualGroup": {
     "displayName": "Seitennavigation",

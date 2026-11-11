@@ -7,7 +7,7 @@
     "z": 11000,
     "height": 305,
     "width": 354.5,
-    "tabOrder": 7000
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "columnChart",
@@ -322,79 +322,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "2a5af4472beded63abc3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_version"
-              }
-            },
-            "Property": "version_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "82f2c0c00677242b31cb",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Version Sort"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "c73c6a58a76c5119a401",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "NB Farming"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e1bca5dee92d8600029a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "NB Opportunity"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "7e258e4087b8b6a6988a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "NB Unknown"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

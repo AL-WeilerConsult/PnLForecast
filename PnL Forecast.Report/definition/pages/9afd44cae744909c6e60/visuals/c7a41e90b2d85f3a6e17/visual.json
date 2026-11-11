@@ -7,7 +7,7 @@
     "z": 13000,
     "height": 320,
     "width": 507.66666666666669,
-    "tabOrder": 13000
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "columnChart",
@@ -350,76 +350,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "f3eb5cb605206a22c228",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Waterfall Anchor"
-              }
-            },
-            "Property": "Anchor"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d1e23d509abd561e7cbb",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Adj Non-adjusted"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8a5534a417c0ec52d2c1",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Adj 1"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "a7d1cf800d691ba05e08",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Adj 2"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "19da4f3bb2d601210c49",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Adj G"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "579f0215abb84a3b9c39",
         "field": {

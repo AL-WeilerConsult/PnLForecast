@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "b5b8cce8acc1a2f2b309",
   "position": {
     "x": 1516,
     "y": 0,
     "z": 500,
     "height": 200,
-    "width": 363
+    "width": 363,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -507,20 +508,6 @@
   "parentGroupName": "b2f0091a6b1c822d1ed0",
   "filterConfig": {
     "filters": [
-      {
-        "name": "bd6fe9d0935a26eac894",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value Current"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "c18b55b1cf3b16ef8dbc",
         "field": {

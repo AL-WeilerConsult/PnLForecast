@@ -7,7 +7,7 @@
     "z": 15000,
     "height": 641,
     "width": 412,
-    "tabOrder": 16000
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "tableEx",
@@ -455,65 +455,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "bf3e8023268d232096b5",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "PnL Lines"
-              }
-            },
-            "Property": "Line"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "db6f762db98129dd7011",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "PnL Line Comparison"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "0274f65ecc20b2d0d4c6",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "PnL Line Current"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "1df6261138633439b447",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "PnL Line Delta"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -6,7 +6,8 @@
     "y": 0,
     "z": 4000,
     "height": 90,
-    "width": 302
+    "width": 302,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "slicer",
@@ -143,23 +144,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "a5809542499cc4075050",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "79848bb8a7fae5c89757",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_organisation"
-              }
-            },
-            "Property": "agency_long_name"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
-  }
+  "parentGroupName": "a5809542499cc4075050"
 }

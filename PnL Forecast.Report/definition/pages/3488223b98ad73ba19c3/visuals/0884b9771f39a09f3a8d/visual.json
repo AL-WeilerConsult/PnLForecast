@@ -4,9 +4,10 @@
   "position": {
     "x": 8,
     "y": 212,
-    "z": 4002,
+    "z": 5000,
     "height": 96,
-    "width": 363
+    "width": 363,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -102,7 +103,6 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -164,24 +164,7 @@
           }
         }
       ]
-    }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "83bd1a81d856c8a58881",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Parameter Brand &. Subgroup"
-              }
-            },
-            "Property": "Parameter Brand &. Subgroup"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
+    },
+    "drillFilterOtherVisuals": true
   }
 }

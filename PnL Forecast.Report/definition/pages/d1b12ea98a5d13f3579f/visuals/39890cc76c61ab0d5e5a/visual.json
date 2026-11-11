@@ -6,7 +6,8 @@
     "y": 211,
     "z": 8000,
     "height": 200,
-    "width": 1879
+    "width": 1879,
+    "tabOrder": 11000
   },
   "visualGroup": {
     "displayName": "Karten",

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Gesamtgruppe - Filter eingeklappt",
+  "name": "20c1fe08205599becfd0",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "a5809542499cc4075050",
+      "059ca2ef0c7dce4ab11d",
+      "07e123d9920554e5303d",
+      "5ac944804145a41abe00",
+      "9b85c151ac467eceb875",
+      "a311e0cb38e81d6d6b55",
+      "f13e7bc20053a0803976",
+      "ba234dd418245a8e0215"
+    ],
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "9afd44cae744909c6e60",
+    "sections": {
+      "9afd44cae744909c6e60": {
+        "visualContainers": {
+          "ba234dd418245a8e0215": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "a5809542499cc4075050": {
+            "isHidden": true
+          }
+        }
+      }
+    }
+  }
+}

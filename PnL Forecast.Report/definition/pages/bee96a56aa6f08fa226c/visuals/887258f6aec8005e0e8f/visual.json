@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "887258f6aec8005e0e8f",
   "position": {
     "x": 1116.9547430433342,
@@ -662,20 +662,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "81e12aee0270bf7913b5",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

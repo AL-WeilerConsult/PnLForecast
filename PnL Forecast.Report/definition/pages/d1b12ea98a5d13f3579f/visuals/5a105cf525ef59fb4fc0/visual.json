@@ -7,7 +7,7 @@
     "z": 14000,
     "height": 641,
     "width": 386,
-    "tabOrder": 15000
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "tableEx",
@@ -372,48 +372,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "51a079a3e93ac22b0a84",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value Deviation"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "50cb27b173c8ce9b2882",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value Current"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "deb926b27703b1854e01",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value Comparison"
-          }
-        },
-        "type": "Advanced"
       },
       {
         "name": "0a069727e188d918ee0b",

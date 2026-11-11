@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Overview - Filter ausgeklappt",
+  "name": "cc7d335b5719bf25899e",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "6b2416ee8dbdc432bfd4",
+      "102cdb7ae6d71f28ca58",
+      "16b2c7870b4304303015",
+      "86418c9bfd5232909a8d",
+      "c79a5075ad1bdb987db0",
+      "f4c0311162e390d2325a",
+      "0884b9771f39a09f3a8d"
+    ],
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "3488223b98ad73ba19c3",
+    "sections": {
+      "3488223b98ad73ba19c3": {
+        "visualContainers": {
+          "0884b9771f39a09f3a8d": {
+            "singleVisual": {
+              "visualType": "advancedSlicerVisual",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "6b2416ee8dbdc432bfd4": {
+            "isHidden": false
+          }
+        }
+      }
+    }
+  }
+}

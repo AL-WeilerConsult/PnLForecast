@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "a5809542499cc4075050",
   "position": {
     "x": 8,
     "y": 430,
     "z": 9000,
     "height": 490,
-    "width": 302
+    "width": 302,
+    "tabOrder": 11000
   },
   "visualGroup": {
     "displayName": "Filterpane",
@@ -33,5 +34,6 @@
         }
       ]
     }
-  }
+  },
+  "isHidden": true
 }

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Risk Detection - Filter eingeklappt",
+  "name": "41469e8be99a83cb2d48",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "2e0d8472842dfa1a1f9a",
+      "33a94bdf417322765478",
+      "44381138c81556cfd4ab",
+      "ca93c794937fe886d377",
+      "eef4232b09342e434d6f",
+      "fa39fe34533a706706f6",
+      "facc02acc1b03b60ff45",
+      "57f43aa05f0cf5ba9af2"
+    ],
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "bee96a56aa6f08fa226c",
+    "sections": {
+      "bee96a56aa6f08fa226c": {
+        "visualContainers": {
+          "57f43aa05f0cf5ba9af2": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "2e0d8472842dfa1a1f9a": {
+            "isHidden": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "eef4232b09342e434d6f",
   "position": {
     "x": 0,
@@ -181,23 +181,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "2e0d8472842dfa1a1f9a",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "ff854484a3e1be6110c5",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_version"
-              }
-            },
-            "Property": "version_report"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
-  }
+  "parentGroupName": "2e0d8472842dfa1a1f9a"
 }

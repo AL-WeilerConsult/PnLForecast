@@ -4,9 +4,10 @@
   "position": {
     "x": 379,
     "y": 0,
-    "z": 2500,
+    "z": 1000,
     "height": 96,
-    "width": 363
+    "width": 363,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "slicer",
@@ -172,23 +173,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "6b2416ee8dbdc432bfd4",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "761dbf9023add4666ffb",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_pnl"
-              }
-            },
-            "Property": "data_type"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
-  }
+  "parentGroupName": "6b2416ee8dbdc432bfd4"
 }

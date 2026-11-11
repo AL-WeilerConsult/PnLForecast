@@ -7,7 +7,7 @@
     "z": 5000,
     "height": 320,
     "width": 507.66666666666669,
-    "tabOrder": 6000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "lineClusteredColumnComboChart",
@@ -463,62 +463,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "72e69966a0b980e2bbd2",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_version"
-              }
-            },
-            "Property": "version_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "6aba5491e4d6b52922ea",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Version Sort"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e2673be5a04602da0c55",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Profit"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "dc825ec9e8991b074f46",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Profit Margin"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

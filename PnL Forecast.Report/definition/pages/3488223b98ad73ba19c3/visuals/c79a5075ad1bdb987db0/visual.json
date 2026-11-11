@@ -4,9 +4,10 @@
   "position": {
     "x": 758,
     "y": 0,
-    "z": 4000,
+    "z": 2000,
     "height": 96,
-    "width": 363
+    "width": 363,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "slicer",
@@ -186,23 +187,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "6b2416ee8dbdc432bfd4",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "683ca0be807abe222c55",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_version"
-              }
-            },
-            "Property": "version_report"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
-  }
+  "parentGroupName": "6b2416ee8dbdc432bfd4"
 }

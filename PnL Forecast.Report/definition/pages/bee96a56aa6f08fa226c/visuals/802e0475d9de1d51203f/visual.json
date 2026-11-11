@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "802e0475d9de1d51203f",
   "position": {
     "x": 671.66666666666674,
@@ -311,48 +311,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "359cc96809f1e3b3c109",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_customer"
-              }
-            },
-            "Property": "main_group_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "aa53045ca0a985b3d82f",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value Deviation"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "76be3fa0845fc2c40db5",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KPI Value Current"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

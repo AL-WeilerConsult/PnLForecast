@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Subgroup - Filter eingeklappt",
+  "name": "fb04e80636c8a0f7dbc9",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "25e2d44649074335a425",
+      "0a6f4a35e5401dc269cd",
+      "2797847126f2e61f054c",
+      "3d0bbe7f2bcefbec2167",
+      "6e83580088d2c1ae31c7",
+      "7952b9627f26a4ea5d97",
+      "cd95baed109323e997cb",
+      "6a4f5cfa32191dec8d55"
+    ],
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "d1b12ea98a5d13f3579f",
+    "sections": {
+      "d1b12ea98a5d13f3579f": {
+        "visualContainers": {
+          "6a4f5cfa32191dec8d55": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "25e2d44649074335a425": {
+            "isHidden": true
+          }
+        }
+      }
+    }
+  }
+}

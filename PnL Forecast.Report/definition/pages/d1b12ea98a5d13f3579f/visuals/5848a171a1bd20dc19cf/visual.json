@@ -7,7 +7,7 @@
     "z": 6000,
     "height": 305,
     "width": 354.5,
-    "tabOrder": 5000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "waterfallChart",
@@ -396,34 +396,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "7049794bf6b467e5520a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Waterfall Value"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "9dfe1c66d9b3075303e0",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Waterfall Anchor"
-              }
-            },
-            "Property": "Anchor"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

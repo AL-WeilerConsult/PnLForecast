@@ -263,62 +263,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "ab40d51c761a0a95337d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_version"
-              }
-            },
-            "Property": "version_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d3670dae417ad31d5048",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Version Sort"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "ab2e3142cec24300dc50",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Gross Income"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "d79000bc8b080e18a7cd",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Profit"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

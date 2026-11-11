@@ -4,9 +4,10 @@
   "position": {
     "x": 1137,
     "y": 0,
-    "z": 2000,
+    "z": 0,
     "height": 96,
-    "width": 363
+    "width": 363,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "slicer",
@@ -213,23 +214,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "6b2416ee8dbdc432bfd4",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "9e563d4ccc018b3b7ea3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "KPI_Selection"
-              }
-            },
-            "Property": "KPI"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
-  }
+  "parentGroupName": "6b2416ee8dbdc432bfd4"
 }
