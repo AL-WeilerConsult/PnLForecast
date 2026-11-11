@@ -23,11 +23,11 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "brand"
+                  "Property": "hoc"
                 }
               },
-              "queryRef": "dim_organisation.brand",
-              "nativeQueryRef": "brand"
+              "queryRef": "dim_organisation.hoc",
+              "nativeQueryRef": "hoc"
             }
           ]
         },
@@ -192,6 +192,18 @@
                   }
                 }
               }
+            },
+            "otherFill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.2
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -248,6 +260,19 @@
             }
           }
         }
+      ],
+      "breakdown": [
+        {
+          "properties": {
+            "maxBreakdowns": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -290,65 +315,13 @@
                 "Entity": "dim_organisation"
               }
             },
-            "Property": "brand"
+            "Property": "hoc"
           }
         },
-        "type": "TopN",
+        "type": "Categorical",
         "filter": {
           "Version": 2,
           "From": [
-            {
-              "Name": "subquery",
-              "Expression": {
-                "Subquery": {
-                  "Query": {
-                    "Version": 2,
-                    "From": [
-                      {
-                        "Name": "d",
-                        "Entity": "dim_organisation",
-                        "Type": 0
-                      },
-                      {
-                        "Name": "_",
-                        "Entity": "_Measures",
-                        "Type": 0
-                      }
-                    ],
-                    "Select": [
-                      {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Source": "d"
-                            }
-                          },
-                          "Property": "brand"
-                        },
-                        "Name": "field"
-                      }
-                    ],
-                    "OrderBy": [
-                      {
-                        "Direction": 2,
-                        "Expression": {
-                          "Measure": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "_"
-                              }
-                            },
-                            "Property": "Waterfall Value"
-                          }
-                        }
-                      }
-                    ],
-                    "Top": 6
-                  }
-                }
-              },
-              "Type": 2
-            },
             {
               "Name": "d",
               "Entity": "dim_organisation",
@@ -358,22 +331,37 @@
           "Where": [
             {
               "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "d"
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "d"
+                              }
+                            },
+                            "Property": "hoc"
                           }
-                        },
-                        "Property": "brand"
-                      }
-                    }
-                  ],
-                  "Table": {
-                    "SourceRef": {
-                      "Source": "subquery"
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ],
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'~'"
+                            }
+                          }
+                        ]
+                      ]
                     }
                   }
                 }
