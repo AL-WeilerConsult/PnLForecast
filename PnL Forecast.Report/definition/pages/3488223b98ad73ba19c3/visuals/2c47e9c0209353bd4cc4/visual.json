@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "2c47e9c0209353bd4cc4",
   "position": {
-    "x": 332,
-    "y": 380,
+    "x": 8,
+    "y": 324,
     "z": 4001,
-    "height": 676,
-    "width": 1555,
+    "height": 700,
+    "width": 1879,
     "tabOrder": 12001
   },
   "visual": {
@@ -327,7 +327,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -341,7 +341,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -355,7 +355,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -369,7 +369,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -383,7 +383,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -397,7 +397,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -411,7 +411,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -425,7 +425,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }
@@ -439,7 +439,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "175D"
                 }
               }
             }

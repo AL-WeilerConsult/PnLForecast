@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6b2416ee8dbdc432bfd4",
   "position": {
-    "x": 0,
-    "y": 480,
+    "x": 387,
+    "y": 212,
     "z": 3000,
-    "height": 392,
-    "width": 325
+    "height": 96,
+    "width": 1500
   },
   "visualGroup": {
     "displayName": "Filterpane",
