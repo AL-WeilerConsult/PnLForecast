@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "ca93c794937fe886d377",
   "position": {
-    "x": 6.6963744691393972,
-    "y": 98.866038437120793,
+    "x": 6.696374469139397,
+    "y": 98.86603843712079,
     "z": 1000,
-    "height": 98.463017643491781,
+    "height": 98.46301764349178,
     "width": 297.36285809938306,
     "tabOrder": 4000
   },
@@ -17,17 +17,42 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "HierarchyLevel": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_pnl"
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Data Type Grouping"
+                        }
+                      },
+                      "Hierarchy": "Data Type"
                     }
                   },
-                  "Property": "data_type"
+                  "Level": "Gruppierung"
                 }
               },
-              "queryRef": "fact_pnl.data_type",
-              "nativeQueryRef": "data_type",
+              "queryRef": "Data Type Grouping.Data Type.Gruppierung",
+              "nativeQueryRef": "Gruppierung",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Data Type Grouping"
+                        }
+                      },
+                      "Hierarchy": "Data Type"
+                    }
+                  },
+                  "Level": "Data Type"
+                }
+              },
+              "queryRef": "Data Type Grouping.Data Type.Data Type",
+              "nativeQueryRef": "Data Type",
               "active": true
             }
           ]
@@ -70,8 +95,8 @@
                 "Version": 2,
                 "From": [
                   {
-                    "Name": "f",
-                    "Entity": "fact_pnl",
+                    "Name": "d",
+                    "Entity": "Data Type Grouping",
                     "Type": 0
                   }
                 ],
@@ -84,10 +109,10 @@
                             "Column": {
                               "Expression": {
                                 "SourceRef": {
-                                  "Source": "f"
+                                  "Source": "d"
                                 }
                               },
-                              "Property": "data_type"
+                              "Property": "Grouping"
                             }
                           }
                         ],
@@ -95,7 +120,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'As Reported'"
+                                "Value": "'as reported, at 100%'"
                               }
                             }
                           ]
@@ -128,7 +153,7 @@
             "selectAllCheckboxEnabled": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -157,7 +182,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Datatype'"
+                  "Value": "'Data Type'"
                 }
               }
             }
