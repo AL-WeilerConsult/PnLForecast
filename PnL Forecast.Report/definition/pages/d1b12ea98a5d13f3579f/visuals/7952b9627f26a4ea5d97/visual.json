@@ -23,11 +23,11 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "subgroup"
+                  "Property": "subgroup_display"
                 }
               },
-              "queryRef": "dim_organisation.subgroup",
-              "nativeQueryRef": "subgroup",
+              "queryRef": "dim_organisation.subgroup_display",
+              "nativeQueryRef": "subgroup_display",
               "active": true
             }
           ]
@@ -73,7 +73,7 @@
                                   "Source": "d"
                                 }
                               },
-                              "Property": "subgroup"
+                              "Property": "subgroup_display"
                             }
                           }
                         ],
@@ -81,7 +81,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'International (Reported)'"
+                                "Value": "'International'"
                               }
                             }
                           ]

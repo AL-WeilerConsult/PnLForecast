@@ -17,17 +17,82 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "HierarchyLevel": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_organisation"
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_organisation"
+                        }
+                      },
+                      "Hierarchy": "Organisation"
                     }
                   },
-                  "Property": "agency_long_name"
+                  "Level": "Subgroup"
                 }
               },
-              "queryRef": "dim_organisation.agency_long_name",
-              "nativeQueryRef": "agency_long_name",
+              "queryRef": "dim_organisation.Organisation.Subgroup",
+              "nativeQueryRef": "Subgroup",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_organisation"
+                        }
+                      },
+                      "Hierarchy": "Organisation"
+                    }
+                  },
+                  "Level": "HoC"
+                }
+              },
+              "queryRef": "dim_organisation.Organisation.HoC",
+              "nativeQueryRef": "HoC",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_organisation"
+                        }
+                      },
+                      "Hierarchy": "Organisation"
+                    }
+                  },
+                  "Level": "Agentur"
+                }
+              },
+              "queryRef": "dim_organisation.Organisation.Agentur",
+              "nativeQueryRef": "Agentur",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_organisation"
+                        }
+                      },
+                      "Hierarchy": "Organisation"
+                    }
+                  },
+                  "Level": "Profitcenter"
+                }
+              },
+              "queryRef": "dim_organisation.Organisation.Profitcenter",
+              "nativeQueryRef": "Profitcenter",
               "active": true
             }
           ]

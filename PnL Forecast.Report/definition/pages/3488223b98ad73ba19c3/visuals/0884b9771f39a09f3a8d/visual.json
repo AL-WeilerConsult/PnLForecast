@@ -88,7 +88,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''dim_organisation''[subgroup]'"
+                                "Value": "'''dim_organisation''[subgroup_display]'"
                               }
                             }
                           ]

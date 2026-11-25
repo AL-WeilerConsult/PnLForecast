@@ -23,13 +23,12 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "subgroup"
+                  "Property": "subgroup_display"
                 }
               },
-              "queryRef": "dim_organisation.subgroup",
-              "nativeQueryRef": "subgroup",
-              "active": true,
-              "displayName": "subgroup"
+              "queryRef": "dim_organisation.subgroup_display",
+              "nativeQueryRef": "subgroup_display",
+              "active": true
             },
             {
               "field": {
@@ -54,11 +53,26 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "agency_short_name"
+                  "Property": "agency_label"
                 }
               },
-              "queryRef": "dim_organisation.agency_short_name",
-              "nativeQueryRef": "agency_short_name",
+              "queryRef": "dim_organisation.agency_label",
+              "nativeQueryRef": "agency_label",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_organisation"
+                    }
+                  },
+                  "Property": "profitcenter_label"
+                }
+              },
+              "queryRef": "dim_organisation.profitcenter_label",
+              "nativeQueryRef": "profitcenter_label",
               "active": false
             }
           ],
@@ -240,16 +254,16 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "dim_organisation"
                   }
                 },
-                "Property": "Profit Version 1"
+                "Property": "subgroup_display"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ]
       }
@@ -262,7 +276,7 @@
         "levels": [
           {
             "queryRefs": [
-              "dim_organisation.subgroup"
+              "dim_organisation.subgroup_display"
             ],
             "isCollapsed": true,
             "identityKeys": [
@@ -273,7 +287,7 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "subgroup"
+                  "Property": "subgroup_display"
                 }
               }
             ],
@@ -288,7 +302,14 @@
           },
           {
             "queryRefs": [
-              "dim_organisation.agency_short_name"
+              "dim_organisation.agency_label"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_organisation.profitcenter_label"
             ],
             "isCollapsed": true,
             "isPinned": true
@@ -300,7 +321,7 @@
               "identityValues": [
                 {
                   "Literal": {
-                    "Value": "'Mediaplus (Reported)'"
+                    "Value": "'Mediaplus'"
                   }
                 }
               ],
@@ -310,7 +331,7 @@
               "identityValues": [
                 {
                   "Literal": {
-                    "Value": "'International (Reported)'"
+                    "Value": "'International'"
                   }
                 }
               ],
