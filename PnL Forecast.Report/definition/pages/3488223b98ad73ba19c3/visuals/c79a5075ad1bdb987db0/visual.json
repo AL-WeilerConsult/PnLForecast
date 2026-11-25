@@ -23,11 +23,11 @@
                       "Entity": "dim_version"
                     }
                   },
-                  "Property": "version_report"
+                  "Property": "version_name"
                 }
               },
-              "queryRef": "dim_version.version_report",
-              "nativeQueryRef": "version_report",
+              "queryRef": "dim_version.version_name",
+              "nativeQueryRef": "version_name",
               "active": true
             }
           ]
@@ -73,7 +73,7 @@
                                   "Source": "d"
                                 }
                               },
-                              "Property": "version_report"
+                              "Property": "version_name"
                             }
                           }
                         ],
@@ -81,21 +81,21 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'FC 3 2025'"
+                                "Value": "'FC III 25/26'"
                               }
                             }
                           ],
                           [
                             {
                               "Literal": {
-                                "Value": "'FC 4 2025'"
+                                "Value": "'FC IV 25/26'"
                               }
                             }
                           ],
                           [
                             {
                               "Literal": {
-                                "Value": "'FC 2 2025'"
+                                "Value": "'FC II 25/26 preliminary'"
                               }
                             }
                           ]
