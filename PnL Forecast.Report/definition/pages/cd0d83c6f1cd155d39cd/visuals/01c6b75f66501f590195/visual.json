@@ -3,9 +3,9 @@
   "name": "01c6b75f66501f590195",
   "position": {
     "x": 1284,
-    "y": 626,
+    "y": 641,
     "z": 11000,
-    "height": 374,
+    "height": 359,
     "width": 616,
     "tabOrder": 7000
   },
@@ -266,6 +266,13 @@
               "expr": {
                 "Literal": {
                   "Value": "1D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

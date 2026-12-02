@@ -3,9 +3,9 @@
   "name": "67b2d11fcb13c191460b",
   "position": {
     "x": 652,
-    "y": 236,
+    "y": 266,
     "z": 5000,
-    "height": 374,
+    "height": 359,
     "width": 616,
     "tabOrder": 4000
   },
@@ -253,6 +253,13 @@
               }
             },
             "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
