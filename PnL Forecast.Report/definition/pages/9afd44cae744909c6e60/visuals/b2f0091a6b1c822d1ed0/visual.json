@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "b2f0091a6b1c822d1ed0",
   "position": {
-    "x": 19.950738916256157,
-    "y": 41.231527093596057,
+    "x": 20,
+    "y": 20,
     "z": 8000,
-    "height": 199.50738916256157,
-    "width": 1879.35960591133
+    "height": 200,
+    "width": 1880
   },
   "visualGroup": {
     "displayName": "Karten",
