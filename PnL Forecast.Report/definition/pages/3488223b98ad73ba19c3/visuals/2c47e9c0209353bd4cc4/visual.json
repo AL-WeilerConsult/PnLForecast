@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2c47e9c0209353bd4cc4",
   "position": {
     "x": 8,
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_organisation.subgroup_display",
-              "nativeQueryRef": "subgroup_display",
-              "active": true
+              "nativeQueryRef": "Subgroup (reported)",
+              "active": true,
+              "displayName": "Subgroup (reported)"
             },
             {
               "field": {
@@ -264,6 +265,19 @@
               }
             },
             "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Total Gross Income Version 1"
+              }
+            },
+            "direction": "Descending"
           }
         ]
       }
@@ -988,14 +1002,21 @@
             "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
             "columnAdjustment": {
               "expr": {
                 "Literal": {
-                  "Value": "'fixedWidth'"
+                  "Value": "'fitToContent'"
+                }
+              }
+            },
+            "defaultColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "90D"
                 }
               }
             }
@@ -1538,6 +1559,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "perRowLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -2187,6 +2215,19 @@
           },
           "selector": {
             "metadata": "_Measures.Contribution Margin Version 1"
+          }
+        }
+      ],
+      "rowTotal": [
+        {
+          "properties": {
+            "applyToHeaders": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]

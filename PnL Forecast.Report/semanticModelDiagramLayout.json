@@ -4,8 +4,8 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 1275.199951171875,
-        "y": 187.19999694824219
+        "x": 1275,
+        "y": 187
       },
       "nodes": [
         {
@@ -236,6 +236,46 @@
           "nodeLineageTag": "adcd8d1a-ba36-4855-ba41-b7b0b9fd47cb",
           "size": {
             "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "Adjustment KPI",
+          "nodeLineageTag": "4bd55fc4-4e45-406f-8717-af36b303ca8a",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "Data Type Grouping",
+          "nodeLineageTag": "d2f03ce8-e43a-497e-8049-d58ae1c52926",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "PnL Lines",
+          "nodeLineageTag": "b722f55b-f808-49db-9c12-179d388fc126",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "Waterfall Anchor",
+          "nodeLineageTag": "ab8c36af-7cfb-477f-9a0d-186239f673b8",
+          "size": {
+            "height": 128,
             "width": 234
           },
           "zIndex": 0

@@ -32,23 +32,14 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'Power BI Design - Monthly Reporting.png'"
+                    "Value": "''"
                   }
                 }
               },
               "url": {
                 "expr": {
-                  "ResourcePackageItem": {
-                    "PackageName": "RegisteredResources",
-                    "PackageType": 1,
-                    "ItemName": "Power_BI_Design_-_Monthly_Repo7569412741989295.png"
-                  }
-                }
-              },
-              "scaling": {
-                "expr": {
                   "Literal": {
-                    "Value": "'Fill'"
+                    "Value": "''"
                   }
                 }
               }
