@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
   "displayName": "Risk Detection - Filter eingeklappt",
   "name": "41469e8be99a83cb2d48",
   "options": {
@@ -21,17 +21,7 @@
     "activeSection": "bee96a56aa6f08fa226c",
     "sections": {
       "bee96a56aa6f08fa226c": {
-        "visualContainers": {
-          "57f43aa05f0cf5ba9af2": {
-            "singleVisual": {
-              "visualType": "slicer",
-              "objects": {},
-              "display": {
-                "mode": "hidden"
-              }
-            }
-          }
-        },
+        "visualContainers": {},
         "visualContainerGroups": {
           "2e0d8472842dfa1a1f9a": {
             "isHidden": true

@@ -2,9 +2,9 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "6a4f5cfa32191dec8d55",
   "position": {
-    "x": 20,
-    "y": 910,
-    "z": 10000,
+    "x": 0,
+    "y": 644,
+    "z": 0,
     "height": 90,
     "width": 302,
     "tabOrder": 5000
@@ -129,8 +129,24 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Waterfall KPI'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   },
+  "parentGroupName": "25e2d44649074335a425",
   "filterConfig": {
     "filters": [
       {
