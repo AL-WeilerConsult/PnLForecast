@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0884b9771f39a09f3a8d",
   "position": {
     "x": 20,
@@ -88,7 +88,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''dim_organisation''[subgroup_display]'"
+                                "Value": "'''dim_organisation''[brand]'"
                               }
                             }
                           ]

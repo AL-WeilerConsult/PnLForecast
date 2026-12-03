@@ -287,5 +287,47 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "6b2416ee8dbdc432bfd4"
+  "parentGroupName": "6b2416ee8dbdc432bfd4",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f99b4d39ad35ce0d1de6",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Data Type Grouping"
+                  }
+                },
+                "Hierarchy": "Data Type"
+              }
+            },
+            "Level": "Gruppierung"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ace725506a982b018101",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Data Type Grouping"
+                  }
+                },
+                "Hierarchy": "Data Type"
+              }
+            },
+            "Level": "Data Type"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
 }

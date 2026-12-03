@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "93fd6de8efd35c297895",
   "position": {
-    "x": 789,
-    "y": 641,
+    "x": 544.187591375566,
+    "y": 641.862287263488,
     "z": 11000,
-    "height": 359,
-    "width": 279,
+    "height": 357.55915458971481,
+    "width": 523.25729939958262,
     "tabOrder": 6000
   },
   "visual": {
@@ -266,6 +266,13 @@
               "expr": {
                 "Literal": {
                   "Value": "1D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

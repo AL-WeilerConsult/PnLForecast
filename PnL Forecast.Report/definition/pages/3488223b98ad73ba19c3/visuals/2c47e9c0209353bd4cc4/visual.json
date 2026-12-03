@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2c47e9c0209353bd4cc4",
   "position": {
-    "x": 20,
-    "y": 162,
+    "x": 40.116392953968,
+    "y": 190.11681878184837,
     "z": 4000,
-    "height": 838,
-    "width": 1880,
+    "height": 802.32785907936011,
+    "width": 1810.4702559225559,
     "tabOrder": 3000
   },
   "visual": {
@@ -23,13 +23,13 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "subgroup_display"
+                  "Property": "brand"
                 }
               },
-              "queryRef": "dim_organisation.subgroup_display",
-              "nativeQueryRef": "Subgroup (reported)",
+              "queryRef": "dim_organisation.brand",
+              "nativeQueryRef": "Brand (reported)",
               "active": true,
-              "displayName": "Subgroup (reported)"
+              "displayName": "Brand (reported)"
             },
             {
               "field": {
@@ -59,7 +59,7 @@
               },
               "queryRef": "dim_organisation.agency_label",
               "nativeQueryRef": "agency_label",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -90,7 +90,8 @@
                 }
               },
               "index": 0,
-              "length": 1
+              "length": 1,
+              "sortDirection": "Ascending"
             }
           ]
         },
@@ -245,8 +246,7 @@
                 }
               },
               "index": 0,
-              "length": 9,
-              "sortDirection": "Descending"
+              "length": 9
             }
           ]
         }
@@ -261,23 +261,36 @@
                     "Entity": "dim_organisation"
                   }
                 },
-                "Property": "subgroup_display"
+                "Property": "brand"
               }
             },
             "direction": "Ascending"
           },
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "dim_organisation"
                   }
                 },
-                "Property": "Total Gross Income Version 1"
+                "Property": "hoc"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_organisation"
+                  }
+                },
+                "Property": "agency_label"
+              }
+            },
+            "direction": "Ascending"
           }
         ]
       }
@@ -290,9 +303,8 @@
         "levels": [
           {
             "queryRefs": [
-              "dim_organisation.subgroup_display"
+              "dim_organisation.brand"
             ],
-            "isCollapsed": true,
             "identityKeys": [
               {
                 "Column": {
@@ -301,7 +313,7 @@
                       "Entity": "dim_organisation"
                     }
                   },
-                  "Property": "subgroup_display"
+                  "Property": "brand"
                 }
               }
             ],
@@ -311,7 +323,6 @@
             "queryRefs": [
               "dim_organisation.hoc"
             ],
-            "isCollapsed": true,
             "isPinned": true
           },
           {
@@ -325,12 +336,21 @@
             "queryRefs": [
               "dim_organisation.profitcenter_label"
             ],
-            "isCollapsed": true,
-            "isPinned": true
+            "isCollapsed": true
           }
         ],
         "root": {
           "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Holding'"
+                  }
+                }
+              ],
+              "isToggled": true
+            },
             {
               "identityValues": [
                 {
@@ -345,7 +365,27 @@
               "identityValues": [
                 {
                   "Literal": {
-                    "Value": "'International'"
+                    "Value": "'Others'"
+                  }
+                }
+              ],
+              "isToggled": true
+            },
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Plan.Net'"
+                  }
+                }
+              ],
+              "isToggled": true
+            },
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Serviceplan'"
                   }
                 }
               ],
