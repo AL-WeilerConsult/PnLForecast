@@ -17,100 +17,6 @@
           "projections": [
             {
               "field": {
-                "HierarchyLevel": {
-                  "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dim_organisation"
-                        }
-                      },
-                      "Hierarchy": "Organisation"
-                    }
-                  },
-                  "Level": "Subgroup"
-                }
-              },
-              "queryRef": "dim_organisation.Organisation.Subgroup",
-              "nativeQueryRef": "Subgroup",
-              "active": true
-            },
-            {
-              "field": {
-                "HierarchyLevel": {
-                  "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dim_organisation"
-                        }
-                      },
-                      "Hierarchy": "Organisation"
-                    }
-                  },
-                  "Level": "HoC"
-                }
-              },
-              "queryRef": "dim_organisation.Organisation.HoC",
-              "nativeQueryRef": "HoC",
-              "active": true
-            },
-            {
-              "field": {
-                "HierarchyLevel": {
-                  "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dim_organisation"
-                        }
-                      },
-                      "Hierarchy": "Organisation"
-                    }
-                  },
-                  "Level": "Agentur"
-                }
-              },
-              "queryRef": "dim_organisation.Organisation.Agentur",
-              "nativeQueryRef": "Agentur",
-              "active": true
-            },
-            {
-              "field": {
-                "HierarchyLevel": {
-                  "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dim_organisation"
-                        }
-                      },
-                      "Hierarchy": "Organisation"
-                    }
-                  },
-                  "Level": "Profitcenter"
-                }
-              },
-              "queryRef": "dim_organisation.Organisation.Profitcenter",
-              "nativeQueryRef": "Profitcenter",
-              "active": true
-            }
-          ]
-        }
-      }
-    },
-    "expansionStates": [
-      {
-        "roles": [
-          "Values"
-        ],
-        "levels": [
-          {
-            "queryRefs": [
-              "dim_organisation.Organisation.Subgroup"
-            ],
-            "identityKeys": [
-              {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
@@ -119,16 +25,13 @@
                   },
                   "Property": "subgroup_display"
                 }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "dim_organisation.Organisation.HoC"
-            ],
-            "identityKeys": [
-              {
+              },
+              "queryRef": "dim_organisation.subgroup_display",
+              "nativeQueryRef": "subgroup_display",
+              "active": true
+            },
+            {
+              "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
@@ -137,16 +40,13 @@
                   },
                   "Property": "hoc"
                 }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "dim_organisation.Organisation.Agentur"
-            ],
-            "identityKeys": [
-              {
+              },
+              "queryRef": "dim_organisation.hoc",
+              "nativeQueryRef": "hoc",
+              "active": true
+            },
+            {
+              "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
@@ -155,137 +55,46 @@
                   },
                   "Property": "agency_label"
                 }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "dim_organisation.Organisation.Profitcenter"
-            ],
-            "isCollapsed": true,
-            "isPinned": true
-          }
-        ],
-        "root": {
-          "children": [
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "null"
-                  }
-                }
-              ],
-              "isToggled": true
+              },
+              "queryRef": "dim_organisation.agency_label",
+              "nativeQueryRef": "agency_label",
+              "active": true
             },
             {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'Serviceplan'"
-                  }
-                }
-              ],
-              "isToggled": true,
-              "children": [
-                {
-                  "identityValues": [
-                    {
-                      "Literal": {
-                        "Value": "'HoC Germany'"
-                      }
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_organisation"
                     }
-                  ],
-                  "children": [
-                    {
-                      "identityValues": [
-                        {
-                          "Literal": {
-                            "Value": "'1300 SP CG HO'"
-                          }
-                        }
-                      ],
-                      "isToggled": true
-                    },
-                    {
-                      "identityValues": [
-                        {
-                          "Literal": {
-                            "Value": "'1310 SP ST'"
-                          }
-                        }
-                      ],
-                      "isToggled": true
+                  },
+                  "Property": "profitcenter_label"
+                }
+              },
+              "queryRef": "dim_organisation.profitcenter_label",
+              "nativeQueryRef": "profitcenter_label",
+              "active": true
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Parameter Brand &. Subgroup"
                     }
-                  ]
+                  },
+                  "Property": "Parameter Brand &. Subgroup"
                 }
-              ]
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'Mediaplus'"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'Plan.Net'"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'Saint Elmo''s'"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'International'"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'Holding'"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'TME'"
-                  }
-                }
-              ],
-              "isToggled": true
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
       }
-    ],
+    },
     "objects": {
       "data": [
         {
